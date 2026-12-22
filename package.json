@@ -1,0 +1,26 @@
+{
+  "name": "opencode-rw-guard",
+  "version": "0.1.0",
+  "description": "Path-based read/write access whitelist and tool removal for OpenCode, implemented as a permission hook.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "permissions",
+    "access-control",
+    "whitelist"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  }
+}
