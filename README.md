@@ -37,8 +37,7 @@ Add to `opencode.jsonc`:
 }
 ```
 
-Also loadable from npm (`opencode-rw-guard`) once published, or from a local
-directory (`"./plugins/rw-guard"`).
+Also loadable from a local directory (`"./plugins/rw-guard"`).
 
 ## Options
 
@@ -74,4 +73,4 @@ opencode reload
 
 ## License
 
-MIT
+BSD-3-Clause
