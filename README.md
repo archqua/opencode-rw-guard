@@ -15,13 +15,13 @@ can hide tools entirely (not just deny them at call time).
 
 ## Install
 
-Add to `opencode.jsonc` (relative paths resolve from the config file):
+Add to `opencode.jsonc`:
 
 ```jsonc
 {
   "plugins": [
     {
-      "package": "./plugins/rw-guard",
+      "package": "github:archqua/opencode-rw-guard",
       "options": {
         "default": "deny",
         "rules": [
@@ -37,11 +37,8 @@ Add to `opencode.jsonc` (relative paths resolve from the config file):
 }
 ```
 
-Or from a published package:
-
-```jsonc
-{ "plugins": [{ "package": "opencode-rw-guard", "options": { "default": "deny", "rules": [] } }] }
-```
+Also loadable from npm (`opencode-rw-guard`) once published, or from a local
+directory (`"./plugins/rw-guard"`).
 
 ## Options
 
